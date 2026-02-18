@@ -12,4 +12,7 @@ Tools used in this project include Tableau for dashboard creation, SQL for data 
 
 This project helps in understanding business performance and identifying key sales insights in a simple and visual way.
 
+Live dashboard 
+https://public.tableau.com/views/CoffeeSalesAnalysisDashboard_17714315956390/Dashboard1?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+
 Created by Nakul Singh
